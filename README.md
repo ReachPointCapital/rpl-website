@@ -10,11 +10,13 @@ Source for reachpointlab.com. Plain HTML, CSS and JavaScript, no build step and 
 | `privacy/stool.html`, `privacy/fast.html`, `privacy/lucid.html` | App privacy policies, served as `/privacy/stool` etc. (Vercel `cleanUrls`). These URLs are referenced by the apps, so do not rename them. |
 | `assets/site.css`, `assets/site.js` | Shared styles and behavior, including the animated background and the light/dark toggle. |
 | `images/` | App icons (512px) and the logo. |
+| `404.html` | The page Vercel shows for any address that does not exist (marked `noindex`). |
+| `robots.txt`, `sitemap.xml` | For search engines. The sitemap lists only pages that may be indexed, so the privacy pages (marked `noindex`) are left out; add a page here when you add an indexable one. |
 
 ## Keep in sync
 
-The header and footer markup is copied into `index.html` and each privacy page, because there is no build step.
-If you change the nav or footer, change it in all four files. `assets/site.css` and `assets/site.js` are also
+The header and footer markup is copied into `index.html`, `404.html` and each privacy page, because there is no build step.
+If you change the nav or footer, change it in all five files. `assets/site.css` and `assets/site.js` are also
 adapted from the Reach Point Capital site (`rpc-website`), so design changes usually belong in both repos.
 
 ## Run it locally
